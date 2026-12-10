@@ -1,0 +1,15 @@
+{
+  "name": "dragons-breath",
+  "owner": { "name": "taverna-bafo-de-dragao" },
+  "metadata": {
+    "description": "Marca, lore e regras de trabalho compartilhadas pelos projetos da Taverna Bafo de Dragão",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "taverna",
+      "source": "./plugins/taverna",
+      "description": "Skills comuns a todos os projetos dragons_breath_*: marca, leitura da lore, mapa dos projetos e delegação para subagentes."
+    }
+  ]
+}

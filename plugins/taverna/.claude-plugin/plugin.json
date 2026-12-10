@@ -1,0 +1,6 @@
+{
+  "name": "taverna",
+  "version": "0.1.0",
+  "description": "Skills comuns a todos os projetos dragons_breath_*: marca, leitura da lore, mapa dos projetos e delegação para subagentes.",
+  "author": { "name": "taverna-bafo-de-dragao" }
+}
