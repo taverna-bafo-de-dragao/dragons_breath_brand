@@ -1,6 +1,6 @@
 ---
 name: taverna-marca
-description: Identidade da marca Taverna Bafo de Dragão — nome, grafia, idioma, paleta, fontes e arquivos de logo. Carregue antes de escrever qualquer texto público, título, capa, página, post, descrição de jogo ou de música que leve o nome da Taverna.
+description: Identidade da marca Taverna Bafo de Dragão — nome, grafia, idioma, símbolo, lemas, espírito da casa, paleta, fontes e arquivos de logo. Carregue antes de escrever qualquer texto público, título, capa, página, post, descrição de jogo ou de música que leve o nome da Taverna.
 ---
 
 # Marca: Taverna Bafo de Dragão
@@ -19,6 +19,24 @@ Nunca abreviar ("TBD", "Bafo") em texto público.
 ## Idioma
 
 Conteúdo em **português do Brasil**. Nomes próprios da lore (Etéria, Alta-Muralha, Aetherion...) seguem a grafia de `dragons_breath_lore`: confira lá antes de escrever, nunca adapte.
+
+## Símbolo, lemas e espírito
+
+Vêm da lore da própria Taverna (`dragons_breath_lore/worlds/taverna/A Taverna Bafo de Dragão.md`). Se a lore mudar, ela vale e esta seção deve ser atualizada.
+
+- **Símbolo:** uma caneca com um pequeno dragão envolvendo um d20. Representa a união entre bebida, fantasia, sorte e aventura. Use-o como referência para emblemas, capas e ícones.
+- **Lemas:** use sempre com estas palavras, sem adaptar:
+  - "Se a história for grande, a caneca é maior!"
+  - "Bebe, canta e joga, meu irmão!"
+- **Filosofia:** o importante não é vencer a aventura, é ter uma boa história para contar depois. Toda aventura merece uma caneca, toda derrota merece outra rodada.
+- **Espírito da casa:** o que o conteúdo da Taverna deve transmitir:
+  - **aventura:** quem entra pode trazer uma história extraordinária;
+  - **camaradagem:** desconhecidos viram companheiros depois de algumas rodadas;
+  - **humor:** exageros, apostas duvidosas, brigas absurdas;
+  - **fantasia:** dragões, tieflings, anões, elfos, magos e aventureiros no mesmo salão;
+  - **caos:** magia descontrolada, cerveja demais e incêndios ocasionais.
+
+O segredo do Djinn (o jogador da mesa é ele disfarçado) nunca aparece em texto público, nem como piada ou pista.
 
 ## Visual
 
@@ -47,4 +65,4 @@ No repositório `dragons_breath_brand`, pasta `assets/`:
 
 ## Em aberto
 
-O tom de voz da marca ainda não foi definido. Até lá, não invente um: siga o texto que já existe no Hub e na lore, e pergunte ao autor quando o tom for decisivo.
+O tom de voz da marca ainda não foi definido como regra de escrita. Até lá, guie-se pelo espírito da casa acima e pelo texto que já existe no Hub e na lore, sem inventar bordões novos, e pergunte ao autor quando o tom for decisivo.
